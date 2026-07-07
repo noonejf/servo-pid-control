@@ -1,8 +1,9 @@
-# Servo PID Control — MATLAB → Embedded → Real Validation
+# Trajectory Control for a Modified Mobile Robot — MATLAB → Embedded → Real Validation
 
-Digital PID position control for a DC servo system, taken through the **full engineering
-cycle**: analytical design in MATLAB, iterative gain search under a hard voltage
-constraint, embedded deployment, and validation against real trajectory data.
+PID trajectory control for a modified mobile robot (wheeled platform), taken through
+the **full engineering cycle**: analytical design in MATLAB, iterative gain search
+under a hard voltage constraint, embedded deployment, and validation against real
+trajectory data logged from the physical robot.
 
 <p align="center">
   <img src="analisis_trayectoria_robot.png" alt="Trajectory analysis" width="70%">
